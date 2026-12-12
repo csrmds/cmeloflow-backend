@@ -16,6 +16,7 @@ const logRoutes = require('./routes/logRoutes')
 const chatRoutes = require('./routes/chatRoutes')
 const templateRoutes = require('./routes/templateRoutes')
 const saleRoutes = require('./routes/saleRoutes')
+const whatsappRoutes = require('./routes/whatsappRoutes')
 
 //CONFIG LOGGER
 //app.use(pinoHttp({ logger }));
@@ -48,6 +49,7 @@ app.use('/calendar', calendarRoutes)
 app.use('/chat', chatRoutes)
 app.use('/templates', templateRoutes)
 app.use('/sales', saleRoutes)
+app.use('/whatsapp', whatsappRoutes)
 app.use('/logs', logRoutes);
 
 
